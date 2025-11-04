@@ -1,0 +1,150 @@
+/* Contenedor principal */
+.user-dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+/* Barra visible con nombre y rol */
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  background: white;
+  padding: 5px 10px;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.user-info:hover {
+  background: #f0f0f0;
+}
+
+/* Avatar */
+.user-avatar {
+  font-size: 1.6rem;
+}
+
+/* Nombre y rol */
+.user-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.2;
+}
+
+.user-name {
+  font-size: 0.95rem;
+  margin: 0;
+  color: #2c3e50;
+}
+
+.user-role {
+  font-size: 0.8rem;
+  color: gray;
+  margin: 0;
+}
+
+/* Flecha */
+.arrow {
+  font-size: 0.7rem;
+  color: #666;
+}
+
+/* Menú desplegable SOLO usuario */
+.user-menu {
+  position: absolute;
+  top: 110%;
+  right: 0;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  list-style: none;
+  padding: 8px 0;
+  margin: 0;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  min-width: 180px;
+  z-index: 2000;
+}
+
+.user-menu li {
+  width: 100%;
+}
+
+.user-menu button {
+  background: none;
+  border: none;
+  width: 100%;
+  text-align: left;
+  padding: 10px 15px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.user-menu button:hover {
+  background: #f5f5f5;
+}
+
+
+/* Contenedor del carrito con badge */
+.cart-link {
+  position: relative;
+  display: inline-block;
+}
+
+/* Badge flotante sobre el carrito */
+.cart-badge {
+  position: absolute;
+  top: -6px;     /* lo sube */
+  right: -12px;  /* lo corre a la derecha */
+  background: #dc3545;
+  color: white;
+  font-size: 11px;
+  font-weight: bold;
+  border-radius: 50%;
+  padding: 2px 6px;
+  line-height: 1;
+  min-width: 18px;
+  text-align: center;
+}
+
+
+/* Estilo compartido para enlaces y botones del menú */
+.user-menu a,
+.user-menu button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  padding: 10px 15px;
+  text-decoration: none;
+  color: #333;
+  font-size: 0.9rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+/* Hover unificado */
+.user-menu a:hover,
+.user-menu button:hover {
+  background: #f5f5f5;
+  color: #007bff; /* azul tipo Bootstrap */
+}
+
+/* Quitar el morado por defecto de los links */
+.user-menu a {
+  color: #333;
+}
+
+.low-stock-alert {
+  background: #fff3cd;
+  color: #856404;
+  padding: 8px 12px;
+  font-size: 0.85rem;
+  border-radius: 6px;
+  margin: 5px 10px;
+  text-align: center;
+  font-weight: bold;
+}

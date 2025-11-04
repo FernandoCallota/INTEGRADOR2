@@ -1,0 +1,124 @@
+/* === Carrito === */
+.carrito-container {
+  padding: 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.carrito-container h2 {
+  text-align: center;
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+  color: #2c3e50;
+}
+
+/* Tabla */
+.carrito-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+}
+
+.carrito-table th {
+  background: #2e7d32;
+  color: white;
+  padding: 12px;
+  text-align: center;
+}
+
+.carrito-table td {
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+  text-align: center;
+}
+
+.carrito-table tr:hover {
+  background: #f9f9f9;
+}
+
+/* Carrito vacío */
+.empty-cart {
+  text-align: center;
+  font-size: 1.1rem;
+  color: #777;
+}
+
+/* Footer */
+.carrito-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 15px;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.carrito-footer h3 {
+  margin: 0;
+  color: #2c3e50;
+}
+
+/* Botones */
+.btn-main {
+  background: #2e7d75;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-main:hover {
+  background: #07f717;
+}
+
+.btn-secundario {
+  background: #757575;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-secundario:hover {
+  background: #616161;
+}
+
+.btn-delete {
+  background: #e53935;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-delete:hover {
+  background: #b71c1c;
+}
+
+.zona-envio {
+  margin: 20px 0;
+  padding: 10px;
+  background: #f9f9f9;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+.zona-envio label {
+  font-weight: bold;
+  margin-right: 10px;
+}
+
+.zona-envio select {
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
